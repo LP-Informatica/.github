@@ -3,6 +3,8 @@
 ### Arquitecto Principal & CTO Fraccional · Medios de Pago, Fintech & Cloud
 **Fundador de Plataformas Fintech & Cloud · ~40 años en Banca, Medios de Pago, BI y Cloud AWS**
 
+🌐 **Portafolio Web Interactivo (ES/EN · CV / PDF):** **[https://leonardo-pedroza.github.io](https://leonardo-pedroza.github.io)**
+
 **ISO 8583 · EMV 100% Full Grade · PCI DSS 4.0 · AWS Payment Cryptography (HSM) · IBM i / AS400 → Cloud · Business Intelligence · IA Generativa**
 
 **Arquitecto Principal, CTO Fraccional y Fundador de Plataformas Fintech & Cloud** con trayectoria continua desde **1986** en banca universal, seguros, *Business Intelligence* y medios de pago de alta criticidad. Diseño y entrego plataformas financieras de punta a punta: desde motores de autorización en tiempo real **ISO 8583 / EMV Full Grade** integrados con **AWS Payment Cryptography (HSM)** y migraciones de switches legados (**IBM i / AS400, Postilion, IST**), hasta **ONMIPAY**, pipelines de **Clearing & Settlement Multi-Moneda (Mastercard IPM)**, plataformas B2B/verticales cloud y consolas operativas potenciadas con **Agentes de IA PCI-safe**.
@@ -72,4 +74,5 @@
 - 📍 **Ubicación:** Caracas, Venezuela · Disponible Remoto Internacional (LATAM · EE. UU. · Europa)
 - ✉️ **Email:** [ynturbis@gmail.com](mailto:ynturbis@gmail.com) · [ynturbis@hotmail.es](mailto:ynturbis@hotmail.es)
 - 📱 **WhatsApp / Teléfono:** [+58 414 2485550](https://wa.me/584142485550)
-- 🐙 **GitHub:** [github.com/LP-Informatica](https://github.com/LP-Informatica)
+- 🌐 **Portafolio Web:** [leonardo-pedroza.github.io](https://leonardo-pedroza.github.io)
+- 🐙 **GitHub:** [github.com/leonardo-pedroza](https://github.com/leonardo-pedroza) · [github.com/LP-Informatica](https://github.com/LP-Informatica)
